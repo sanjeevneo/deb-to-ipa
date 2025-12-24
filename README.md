@@ -1,4 +1,22 @@
-# Deb to IPA
+# deb2ipa
+
+Convert iOS/tvOS `.deb` packages to `.ipa` files on macOS. No dependencies.
+
+## Install
+
+Copy the relevant function from `deb2ipa` into:
+- Bash/Zsh: `~/.bashrc` or `~/.zshrc`
+- Fish: `~/.config/fish/config.fish`
+
+## Usage
+```
+deb2ipa <file.deb>
+```
+
+Output: `.ipa` in same directory as input.
+
+---
+
 
 ▶️ Convert an application from a deb to an IPA with a GitHub workflow.
 
